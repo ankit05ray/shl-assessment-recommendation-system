@@ -1,0 +1,13 @@
+pandas
+numpy
+requests
+beautifulsoup4
+sentence-transformers
+faiss-cpu
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-openai
+openai
+pydantic

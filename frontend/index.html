@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>SHL Assessment Recommender</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>SHL AI Assessment Recommender</h1>
+<button id="darkToggle">🌙</button>
+</header>
+
+<div class="container">
+
+<div class="left">
+
+<h2>Job Description</h2>
+
+<textarea id="query" placeholder="Paste job description here..."></textarea>
+
+<label>Number of Recommendations</label>
+
+<select id="k">
+<option value="3">3</option>
+<option value="5" selected>5</option>
+<option value="10">10</option>
+</select>
+
+<button onclick="getRecommendations()">🔎 Analyze & Recommend</button>
+
+<div id="loading">
+<div class="loader"></div>
+<p>AI analyzing job requirements...</p>
+</div>
+
+</div>
+
+<div class="right">
+
+<h2>Recommended Assessments</h2>
+
+<div id="results"></div>
+
+</div>
+
+</div>
+
+<h3 class="historyTitle">Recent Queries</h3>
+<ul id="history"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
